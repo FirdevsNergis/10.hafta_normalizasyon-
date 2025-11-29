@@ -1,0 +1,48 @@
+create database uygulama;
+go 
+use uygulama;
+go 
+
+create table sehirler( 
+sehır_adı nvarchar, 
+sehir_kodu nvarchar,
+ilce_ad nvarchar,
+);
+
+create table musteriler(
+musteri_adı nvarchar,
+musteri_soyadı nvarchar,
+musteri_id nvarchar,
+);
+
+insert into sehirler
+values( ' istanbul' , 34, ' florya');
+
+insert into musteriler 
+values( ' nergis', ' boz' , 522);
+
+select*from sehirler
+
+////////////////////////
+
+create database 10.hafta
+go
+use 10.hafta
+go 
+
+create table ogrenci_bilgi( 
+ad_soyadı nvarchar,
+ogrenci_bölümü nvarchar,
+ogrenci_sınıfı int ,
+ogrenci_dogum_tarihi date,
+);
+
+create table ogrenci_not(
+ogrenci_not nvarchar,
+ders_kodu nvarchar, 
+vize int,
+fınal int, 
+sozlu int, 
+ortalama int,
+);
+////////
